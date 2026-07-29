@@ -1,0 +1,27 @@
+{
+  "name": "coachly-saas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Coachly — multi-tenant SaaS for coaching institutes in India. Backend + shared code; frontend built with Lovable.",
+  "type": "module",
+  "scripts": {
+    "db:push": "supabase db push",
+    "db:reset": "supabase db reset",
+    "types:gen": "supabase gen types typescript --local > src/types/database.types.ts",
+    "functions:serve": "supabase functions serve",
+    "functions:deploy": "supabase functions deploy create-razorpay-order && supabase functions deploy notify && supabase functions deploy razorpay-webhook --no-verify-jwt",
+    "secrets:set": "supabase secrets set --env-file .env.local"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  },
+  "keywords": [
+    "saas",
+    "edtech",
+    "coaching",
+    "supabase",
+    "india",
+    "razorpay"
+  ],
+  "license": "UNLICENSED"
+}
