@@ -21,10 +21,17 @@ Everything except the UI is built. This guide shows how to wire it all up so you
 
 ## Step-by-step setup
 
-### 1. Create the Supabase project & apply the DB
+### 1. Apply the DB to your Supabase project
+
+> **Using Lovable's built-in Supabase?** You don't need to create a new project.
+> Just apply the schema to the project Lovable is connected to.
+
+**Easiest — one paste:** open the Supabase **SQL Editor** and paste the entire
+[`supabase/setup.sql`](../supabase/setup.sql) file, then **Run**. It contains the
+schema + auth trigger + seed data merged in the correct order (idempotent).
+
 ```bash
-# Option A: dashboard — paste schema.sql then migrations/0001... into SQL Editor
-# Option B: CLI
+# Or via CLI:
 supabase login
 supabase link --project-ref <your-ref>
 supabase db push

@@ -19,6 +19,7 @@ coachly-saas/
 │   ├── DATABASE_SCHEMA.md      ← DB design, ERD, how to apply
 │   └── LOVABLE_GUIDE.md        ← copy-paste prompts to build the frontend
 └── supabase/
+    ├── setup.sql              ← ONE-PASTE: schema + trigger + seed combined
     ├── schema.sql             ← full Postgres schema + RLS (run in Supabase)
     └── seed.sql               ← demo data for dev/testing
 ```
@@ -49,10 +50,9 @@ coachly-saas/
 ## 🚀 Quick start
 
 ### 1. Set up the backend (Supabase)
-1. Create a project at [supabase.com](https://supabase.com).
-2. In **SQL Editor**, run [`supabase/schema.sql`](supabase/schema.sql).
-3. (Optional) Run [`supabase/seed.sql`](supabase/seed.sql) for demo data.
-4. Copy your **Project URL** + **anon key**.
+1. Open the Supabase **SQL Editor** (Lovable's connected project, or a new one).
+2. Paste the entire [`supabase/setup.sql`](supabase/setup.sql) and **Run** — that's the whole DB in one shot.
+3. If using your own project: copy your **Project URL** + **anon key** into `.env.local`.
 
 ### 2. Configure environment
 ```bash

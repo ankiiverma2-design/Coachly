@@ -4,11 +4,11 @@ Backend is **Supabase (Postgres)**. The full DDL lives in [`../supabase/schema.s
 
 ## How to apply
 
-**Option A — Supabase Dashboard (easiest):**
-1. Create a project at [supabase.com](https://supabase.com).
-2. Open **SQL Editor** → paste the contents of `supabase/schema.sql` → **Run**.
-3. (Optional) Paste `supabase/seed.sql` for demo data.
-4. Copy your **Project URL** and **anon key** into `.env.local` (see `.env.example`).
+**Option A — One paste (easiest):**
+1. Open the Supabase **SQL Editor** (in the project Lovable is connected to, or a new one).
+2. Paste the entire [`../supabase/setup.sql`](../supabase/setup.sql) → **Run**.
+   It merges the schema + auth trigger + seed data in the right order.
+3. If using your own project: copy your **Project URL** and **anon key** into `.env.local`.
 
 **Option B — Supabase CLI:**
 ```bash
