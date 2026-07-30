@@ -113,9 +113,18 @@ Full details in [`docs/PRD.md`](docs/PRD.md).
 
 ---
 
+## 📚 More docs
+
+- [CONTRIBUTING.md](CONTRIBUTING.md) — dev setup & how to run checks
+- [DEPLOY.md](DEPLOY.md) — step-by-step Render + Lovable walkthrough
+- [docs/API.md](docs/API.md) — endpoint / helper reference
+- [docs/PRD.md](docs/PRD.md) · [docs/DATABASE_SCHEMA.md](docs/DATABASE_SCHEMA.md) · [docs/LOVABLE_GUIDE.md](docs/LOVABLE_GUIDE.md) · [docs/INTEGRATION.md](docs/INTEGRATION.md)
+
+---
+
 ## 📄 License
 
-Proprietary — all rights reserved (update as you see fit).
+[MIT](LICENSE) © 2026 ankiiverma2-design
 
 ---
 
