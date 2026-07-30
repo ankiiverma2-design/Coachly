@@ -115,6 +115,7 @@ Full details in [`docs/PRD.md`](docs/PRD.md).
 
 ## 📚 More docs
 
+- [docs/NEXT_STEPS.md](docs/NEXT_STEPS.md) — 👈 **start here** to continue the build (handoff guide)
 - [CONTRIBUTING.md](CONTRIBUTING.md) — dev setup & how to run checks
 - [DEPLOY.md](DEPLOY.md) — step-by-step Render + Lovable walkthrough
 - [docs/API.md](docs/API.md) — endpoint / helper reference
